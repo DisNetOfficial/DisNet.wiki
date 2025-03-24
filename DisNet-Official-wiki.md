@@ -1,4 +1,4 @@
-DisNet
+# DisNet
 
 DisNet is a modified version of the discord.py library designed for creating online games or applications. This library does not require a host or other complex setups, making it convenient for quickly creating servers using Discord bots.
 
@@ -14,9 +14,9 @@ Here’s an example of how to use DisNet to create a simple Discord bot:
 
 import DisNet.DisNet as ds
 
-# Create the bot
+###  Create the bot
 bot = ds.bot
-# Bot token
+### Bot token
 TOKEN = 'YOUR_DISCORD_TOKEN'
 
 @bot.event
@@ -26,7 +26,7 @@ async def on_ready():
 
 bot.run(TOKEN)
 
-Methods
+# Methods
 
     sendData.sendData(chanell, message): Sends a message to the specified channel.
 
