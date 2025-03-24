@@ -12,7 +12,7 @@ Example Usage
 
 Here’s an example of how to use DisNet to create a simple Discord bot:
 
-import DisNet.DisNet as ds
+import DisNet as ds
 
 ###  Create the bot
 bot = ds.bot
@@ -28,13 +28,13 @@ bot.run(TOKEN)
 
 # Methods
 
-## await DisNet.messagesManager.sendData(server_id, message): Sends a message to the specified channel.
+## await DisNet.messagesManager.sendData(chanell, message): Sends a message to the specified channel.
 
 chanell: Channel ID.
 
 message: Message to send.
 
-## data = await DisNet.messagesManager.getData(server_id, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
+## data = await DisNet.messagesManager.getData(chanell, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
 
 chanell: Channel ID.
 
@@ -42,7 +42,7 @@ messagesLength: Number of messages to retrieve (default is None).
 
 messagesNum: Message number to retrieve (default is None).
 
-## await DisNet.messagesManager.clearMessages(server_id, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
+## await DisNet.messagesManager.clearMessages(chanell, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
 
 chanell: Channel ID.
 
@@ -50,7 +50,7 @@ messagesLength: Number of messages to delete (default is None).
 
 messagesNum: Message number to delete (default is None).
 
-## await DisNet.messagesManager.editMessages(server_id, messagesLength=None, messagesNum=None, newMessage='pon'): Edits a message in the specified channel.
+## await DisNet.messagesManager.editMessages(chanell, messagesLength=None, messagesNum=None, newMessage='pon'): Edits a message in the specified channel.
 
 chanell: Channel ID.
 
