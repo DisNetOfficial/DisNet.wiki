@@ -34,9 +34,9 @@ chanell: Channel ID.
 
 message: Message to send.
 
-## data = await DisNet.messagesManager.getData(server_id, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
+## data = await DisNet.messagesManager.getData(chanell, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
 
-data: return value/message
+data: Return value
 
 chanell: Channel ID.
 
@@ -44,7 +44,7 @@ messagesLength: Number of messages to retrieve (default is None).
 
 messagesNum: Message number to retrieve (default is None).
 
-## await DisNet.messagesManager.clearMessages(server_id, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
+## await DisNet.messagesManager.clearMessages(chanell, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
 
 chanell: Channel ID.
 
@@ -52,7 +52,7 @@ messagesLength: Number of messages to delete (default is None).
 
 messagesNum: Message number to delete (default is None).
 
-## await DisNet.messagesManager.editMessages(server_id, messagesLength=None, messagesNum=None, newMessage='pon'): Edits a message in the specified channel.
+## await DisNet.messagesManager.editMessages(chanell, messagesLength=None, messagesNum=None, newMessage='pon'): Edits a message in the specified channel.
 
 chanell: Channel ID.
 
@@ -62,7 +62,9 @@ messagesNum: Message number to edit (default is None).
 
 newMessage: New text for the message.
 
-## await DisNet.DBase(chanell_id).addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
+## await DisNet.DBase(chanell).addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
+
+chanell: Chanell ID.
 
 kwargs: Parameters to add to the database.
 
