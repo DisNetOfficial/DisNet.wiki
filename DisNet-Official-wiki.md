@@ -28,13 +28,13 @@ bot.run(TOKEN)
 
 # Methods
 
-## sendData.sendData(chanell, message): Sends a message to the specified channel.
+## await sendData.sendData(chanell, message): Sends a message to the specified channel.
 
 chanell: Channel ID.
 
 message: Message to send.
 
-## messagesManager.getData(chanell, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
+## await messagesManager.getData(chanell, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
 
 chanell: Channel ID.
 
@@ -42,7 +42,7 @@ messagesLength: Number of messages to retrieve (default is None).
 
 messagesNum: Message number to retrieve (default is None).
 
-## messagesManager.clearMessages(chanell, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
+## await messagesManager.clearMessages(chanell, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
 
 chanell: Channel ID.
 
@@ -50,7 +50,7 @@ messagesLength: Number of messages to delete (default is None).
 
 messagesNum: Message number to delete (default is None).
 
-## messagesManager.editMessages(chanell, messagesLength=None, messagesNum=None, newMessage=None): Edits a message in the specified channel.
+## await messagesManager.editMessages(chanell, messagesLength=None, messagesNum=None, newMessage=None): Edits a message in the specified channel.
 
 chanell: Channel ID.
 
@@ -60,15 +60,15 @@ messagesNum: Message number to edit (default is None).
 
 newMessage: New text for the message.
 
-## DBase(chanell_id).addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
+## await DBase(chanell_id).addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
 
 kwargs: Parameters to add to the database.
 
-## DBase(chanell_id).findInDBase(need): Searches for data in the database that matches the provided set of values.
+## await DBase(chanell_id).findInDBase(need): Searches for data in the database that matches the provided set of values.
 
 need: Dictionary with keys and values for search.
 
-## DBase(chanell_id).editDBasaData(oldData, newData): Edits data in the database, replacing old data with new data.
+## await DBase(chanell_id).editDBasaData(oldData, newData): Edits data in the database, replacing old data with new data.
 
 oldData: Old data to search for.
 
