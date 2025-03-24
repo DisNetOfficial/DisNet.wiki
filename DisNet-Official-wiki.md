@@ -28,13 +28,13 @@ bot.run(TOKEN)
 
 # Methods
 
-    sendData.sendData(chanell, message): Sends a message to the specified channel.
+    ## sendData.sendData(chanell, message): Sends a message to the specified channel.
 
         chanell: Channel ID.
 
         message: Message to send.
 
-    messagesManager.getData(chanell, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
+    ## messagesManager.getData(chanell, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
 
         chanell: Channel ID.
 
@@ -42,7 +42,7 @@ bot.run(TOKEN)
 
         messagesNum: Message number to retrieve (default is None).
 
-    messagesManager.clearMessages(chanell, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
+    ## messagesManager.clearMessages(chanell, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
 
         chanell: Channel ID.
 
@@ -50,7 +50,7 @@ bot.run(TOKEN)
 
         messagesNum: Message number to delete (default is None).
 
-    messagesManager.editMessages(chanell, messagesLength=None, messagesNum=None, newMessage=None): Edits a message in the specified channel.
+    ## messagesManager.editMessages(chanell, messagesLength=None, messagesNum=None, newMessage=None): Edits a message in the specified channel.
 
         chanell: Channel ID.
 
@@ -60,15 +60,15 @@ bot.run(TOKEN)
 
         newMessage: New text for the message.
 
-    DBase.addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
+    ## DBase.addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
 
         kwargs: Parameters to add to the database.
 
-    DBase.findInDBase(need): Searches for data in the database that matches the provided set of values.
+    ## DBase.findInDBase(need): Searches for data in the database that matches the provided set of values.
 
         need: Dictionary with keys and values for search.
 
-    DBase.editDBasaData(oldData, newData): Edits data in the database, replacing old data with new data.
+    ## DBase.editDBasaData(oldData, newData): Edits data in the database, replacing old data with new data.
 
         oldData: Old data to search for.
 
