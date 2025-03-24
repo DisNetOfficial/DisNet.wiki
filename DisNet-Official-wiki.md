@@ -60,15 +60,15 @@ messagesNum: Message number to edit (default is None).
 
 newMessage: New text for the message.
 
-## DBase.addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
+## DBase(chanell_id).addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
 
 kwargs: Parameters to add to the database.
 
-## DBase.findInDBase(need): Searches for data in the database that matches the provided set of values.
+## DBase(chanell_id).findInDBase(need): Searches for data in the database that matches the provided set of values.
 
 need: Dictionary with keys and values for search.
 
-## DBase.editDBasaData(oldData, newData): Edits data in the database, replacing old data with new data.
+## DBase(chanell_id).editDBasaData(oldData, newData): Edits data in the database, replacing old data with new data.
 
 oldData: Old data to search for.
 
