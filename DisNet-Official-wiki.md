@@ -8,7 +8,7 @@ To install DisNet, run the following command:
 
 pip install DisNet
 
-Usage Example
+Example Usage
 
 Here’s an example of how to use DisNet to create a simple Discord bot:
 
@@ -21,62 +21,55 @@ TOKEN = 'YOUR_DISCORD_TOKEN'
 
 @bot.event
 async def on_ready():
-    # Example of working with DisNet methods
+    # Example usage of methods from DisNet
     await ds.messagesManager.sendData(1351879148343263352, 'Hello, world!')
 
 bot.run(TOKEN)
 
 Methods
 
-    sendData.sendData(chanell, message)
-    Sends a message to the specified channel.
+    sendData.sendData(chanell, message): Sends a message to the specified channel.
 
         chanell: Channel ID.
 
-        message: The message to send.
+        message: Message to send.
 
-    messagesManager.getData(chanell, messagesLength=None, messagesNum=None)
-    Retrieves messages from the specified channel.
-
-        chanell: Channel ID.
-
-        messagesLength: The number of messages to retrieve (default is None).
-
-        messagesNum: The message number to retrieve (default is None).
-
-    messagesManager.clearMessages(chanell, messagesLength=None, messagesNum=None)
-    Deletes messages in the specified channel.
+    messagesManager.getData(chanell, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
 
         chanell: Channel ID.
 
-        messagesLength: The number of messages to delete (default is None).
+        messagesLength: Number of messages to retrieve (default is None).
 
-        messagesNum: The message number to delete (default is None).
+        messagesNum: Message number to retrieve (default is None).
 
-    messagesManager.editMessages(chanell, messagesLength=None, messagesNum=None, newMessage=None)
-    Edits a message in the specified channel.
+    messagesManager.clearMessages(chanell, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
 
         chanell: Channel ID.
 
-        messagesLength: The number of messages to edit (default is None).
+        messagesLength: Number of messages to delete (default is None).
 
-        messagesNum: The message number to edit (default is None).
+        messagesNum: Message number to delete (default is None).
 
-        newMessage: The new content of the message.
+    messagesManager.editMessages(chanell, messagesLength=None, messagesNum=None, newMessage=None): Edits a message in the specified channel.
 
-    DBase.addData(kwargs)
-    Adds data to the database. Data is passed as key-value pairs.
+        chanell: Channel ID.
 
-        kwargs: The parameters to be added to the database.
+        messagesLength: Number of messages to edit (default is None).
 
-    DBase.findInDBase(need)
-    Searches for data in the database that matches the given set of values.
+        messagesNum: Message number to edit (default is None).
 
-        need: A dictionary with keys and values to search for.
+        newMessage: New text for the message.
 
-    DBase.editDBasaData(oldData, newData)
-    Edits data in the database, replacing old data with new data.
+    DBase.addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
 
-        oldData: The old data to search for.
+        kwargs: Parameters to add to the database.
 
-        newData: The new data to replace the old one.
+    DBase.findInDBase(need): Searches for data in the database that matches the provided set of values.
+
+        need: Dictionary with keys and values for search.
+
+    DBase.editDBasaData(oldData, newData): Edits data in the database, replacing old data with new data.
+
+        oldData: Old data to search for.
+
+        newData: New data to replace the old one.
