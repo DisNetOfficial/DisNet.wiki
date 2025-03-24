@@ -34,7 +34,9 @@ chanell: Channel ID.
 
 message: Message to send.
 
-##data = await DisNet.messagesManager.getData(server_id, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
+## data = await DisNet.messagesManager.getData(server_id, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
+
+data: return value/message
 
 chanell: Channel ID.
 
