@@ -28,13 +28,13 @@ bot.run(TOKEN)
 
 # Methods
 
-## await sendData.sendData(chanell, message): Sends a message to the specified channel.
+## await DisNet.messagesManager.sendData(server_id, message): Sends a message to the specified channel.
 
 chanell: Channel ID.
 
 message: Message to send.
 
-## await messagesManager.getData(chanell, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
+##data = await DisNet.messagesManager.getData(server_id, messagesLength=None, messagesNum=None): Retrieves messages from the specified channel.
 
 chanell: Channel ID.
 
@@ -42,7 +42,7 @@ messagesLength: Number of messages to retrieve (default is None).
 
 messagesNum: Message number to retrieve (default is None).
 
-## await messagesManager.clearMessages(chanell, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
+## await DisNet.messagesManager.clearMessages(server_id, messagesLength=None, messagesNum=None): Deletes messages from the specified channel.
 
 chanell: Channel ID.
 
@@ -50,7 +50,7 @@ messagesLength: Number of messages to delete (default is None).
 
 messagesNum: Message number to delete (default is None).
 
-## await messagesManager.editMessages(chanell, messagesLength=None, messagesNum=None, newMessage=None): Edits a message in the specified channel.
+## await DisNet.messagesManager.editMessages(server_id, messagesLength=None, messagesNum=None, newMessage='pon'): Edits a message in the specified channel.
 
 chanell: Channel ID.
 
@@ -60,15 +60,15 @@ messagesNum: Message number to edit (default is None).
 
 newMessage: New text for the message.
 
-## await DBase(chanell_id).addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
+## await DisNet.DBase(chanell_id).addData(kwargs): Adds data to the database. Data is passed as key-value pairs.
 
 kwargs: Parameters to add to the database.
 
-## await DBase(chanell_id).findInDBase(need): Searches for data in the database that matches the provided set of values.
+##findIs, data = await DisNet.DBase(chanell_id).findInDBase(need): Searches for data in the database that matches the provided set of values.
 
 need: Dictionary with keys and values for search.
 
-## await DBase(chanell_id).editDBasaData(oldData, newData): Edits data in the database, replacing old data with new data.
+## await DisNet.DBase(chanell_id).editDBasaData(oldData, newData): Edits data in the database, replacing old data with new data.
 
 oldData: Old data to search for.
 
