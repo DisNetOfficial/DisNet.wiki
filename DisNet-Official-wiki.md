@@ -28,7 +28,7 @@ bot.run(TOKEN)
 
 # Methods
 
-## await DisNet.messagesManager.sendData(server_id, message): Sends a message to the specified channel.
+## await DisNet.messagesManager.sendData(chanell, message): Sends a message to the specified channel.
 
 chanell: Channel ID.
 
